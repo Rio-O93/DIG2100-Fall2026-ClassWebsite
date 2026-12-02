@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Reviews & FAQs</title>
+        <link rel="stylesheet" href="ReviewStyle.css">
+    <script defer data-domain="beige-herminia-98.tiiny.site" src="https://analytics.tiiny.net/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script></head>
+
+    <body>
+        <header>
+            <h1>Reviews & FAQs</h1>
+        </header>
+
+        <div class="page-layout">
+            <aside class="sidebar">
+                <div class="logo">
+                    <h2>Home of the Cakes</h2>
+                </div>
+
+                <nav>
+                    <a href="WD-homepage-classwebsite.html">HOME</a>
+                    <a href="WD-homepage-classwebsite.html">ABOUT</a>
+                    <a href="WD-homepage-clßasswebsite.html">ORDERING</a>
+                    <a href="WD-homepage-classwebsite.html">REVIEWS</a>
+                </nav>
+            </aside>
+        
+            <main>
+                <section class="review-section" id="reviews">
+                    <h2>Customer Reviews</h2>
+                
+                    <form class="review-form">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name">
+
+                        <label for="review">Your Review:</label>
+                        <textarea id="review" name="review" placeholder="Share your sweet experience.."></textarea>
+
+                        <button type="submit"> Submit Review</button>
+                    </form>
+                </section>
+
+                <section class="faq-section" id="faqs">
+                    <h2>FAQs</h2>
+
+                    <div class="faq-item">
+                        <h3>FAQ1</h3>
+                    </div>    
+                    <div class="faq-item">
+                        <h3>FAQ2</h3>
+                    </div>    
+                    <div class="faq-item">
+                        <h3>FAQ3</h3>
+                    </div>    
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            Home of the Cakes <br>
+		    &copy; GCSC DIG2100 Fall 2026
+        </footer>
+
+
+    </body>
+
+
+    
+</html>
